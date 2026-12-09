@@ -2,13 +2,11 @@
 from pathlib import Path
 
 from fastapi import FastAPI
-from fastapi.staticfiles import StaticFiles
 
 from jobfeed.feed import load, search
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_FILE = BASE_DIR / "data" / "jobs.json"
-PUBLIC_DIR = BASE_DIR / "public"
 
 app = FastAPI(
     title="Beep Job Feed API",
