@@ -49,8 +49,8 @@ def get_jobs(
 
 # Serve the frontend locally.
 # Vercel also serves public/ as static assets.
-app.mount(
-    "/",
-    StaticFiles(directory=str(PUBLIC_DIR), html=True),
-    name="frontend"
-)
+# app.mount(
+#     "/",
+#     StaticFiles(directory=str(PUBLIC_DIR), html=True),
+#     name="frontend"
+# )
